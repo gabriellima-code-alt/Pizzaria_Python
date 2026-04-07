@@ -1,0 +1,30 @@
+[
+    {
+        "id": 2,
+        "sabores": [
+            "4Queijos",
+            "Mussarela",
+            "Bacon"
+        ],
+        "tamanho": "GG",
+        "massa": "Pan"
+    },
+    {
+        "id": 3,
+        "sabores": [
+            "4 Queijos",
+            "Bacon",
+            "Palmito"
+        ],
+        "tamanho": "G",
+        "massa": "Tradicional"
+    },
+    {
+        "id": 4,
+        "sabores": [
+            "Frango"
+        ],
+        "tamanho": "P",
+        "massa": "fina"
+    }
+]
